@@ -16592,10 +16592,10 @@ index a281f4fd7cc0c3710f9a1b5faf4fc3fd2faa539b..627839e825d93012103ae1a920944308
                  BlockPos pos = this.blockPosition();
                  boolean isConcrete = this.blockState.getBlock() instanceof ConcretePowderBlock;
 diff --git a/net/minecraft/world/entity/item/ItemEntity.java b/net/minecraft/world/entity/item/ItemEntity.java
-index 3c0993eab7c0de0ab537c2715d95fc225d1f17df..5cdc0fde8aa18f6337c48b70430f40ee956d312a 100644
+index 0bada2b92200141e5a01e738400e0a82af3ea4a3..934a1e19505608fcc3602ce5ecdb75c48beaada8 100644
 --- a/net/minecraft/world/entity/item/ItemEntity.java
 +++ b/net/minecraft/world/entity/item/ItemEntity.java
-@@ -499,9 +499,20 @@ public class ItemEntity extends Entity implements TraceableEntity {
+@@ -500,9 +500,20 @@ public class ItemEntity extends Entity implements TraceableEntity {
          return false;
      }
  
@@ -17437,7 +17437,7 @@ index 445c5cafad71028171c1f261939661775dd7f2bd..f237d44dc6c0e794a274669ffa9ebc06
      // Paper end
  
 diff --git a/net/minecraft/world/inventory/AbstractContainerMenu.java b/net/minecraft/world/inventory/AbstractContainerMenu.java
-index 08a4311adcba2b66f47e1e613fd73ff1312d5d97..9ab302f007e7a18ebdfdeb3991d1fd5c4af392ac 100644
+index 2393c85475c82b18bf8a5a03bb79a1f45046bc9c..6c7468eaa9a75d5a7142642133a1fd5266b08cac 100644
 --- a/net/minecraft/world/inventory/AbstractContainerMenu.java
 +++ b/net/minecraft/world/inventory/AbstractContainerMenu.java
 @@ -725,7 +725,7 @@ public abstract class AbstractContainerMenu {
@@ -20325,7 +20325,7 @@ index f902698992ccf49b7b45cfe875b5bf905d68001a..5e70a61b92ef1fddf84ca72ee41267dc
          return tag;
      }
 diff --git a/net/minecraft/world/level/storage/loot/functions/ExplorationMapFunction.java b/net/minecraft/world/level/storage/loot/functions/ExplorationMapFunction.java
-index 557e15f658abf4bb7750bdb37d2d18e2d2fce14a..7c359a76dcf71d9bf53710e90e171d108f2b34ff 100644
+index 484ea413495dc6ccba5a1436b9cd017f3e7c2199..d2b800508f51f1d307d3c1aff9bff6e8d2c095df 100644
 --- a/net/minecraft/world/level/storage/loot/functions/ExplorationMapFunction.java
 +++ b/net/minecraft/world/level/storage/loot/functions/ExplorationMapFunction.java
 @@ -123,7 +123,7 @@ public class ExplorationMapFunction extends LootItemConditionalFunction.ContextU
